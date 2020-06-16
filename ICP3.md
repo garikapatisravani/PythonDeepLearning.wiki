@@ -3,10 +3,15 @@
 **# Task 1**
 
 Create a class Employee and then do the following
+
 •Create a data member to count the number of Employees
+
 •Create a constructor to initialize name, family, salary, department
+
 •Create a function to average salary
+
 •Create a Fulltime Employee class and it should inherit the properties of Employee class
+
 •Create the instances of Fulltime Employee class and Employee class and call their member functions.
 
 Source code:
@@ -20,11 +25,17 @@ Output:
 **# Web scraping**
 
 Write a simple program that parse a Wiki page 
+
 mentioned below and follow the instructions:
+
 https://en.wikipedia.org/wiki/Deep_learning
+
 •Print out the title of the page
+
 •Find all the links in the page (‘a’ tag)
+
 •Iterate over each tag(above) then return the link using attribute "href" using get
+
 •Save all the links in the file
 
 Source code:
