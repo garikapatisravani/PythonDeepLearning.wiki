@@ -11,9 +11,12 @@ Output:
 
 ![](https://github.com/garikapatisravani/PythonDeepLearning/blob/master/ICP4/screenshots/Correlation_Output.PNG)
 
-2. Implement Naïve Bayes method using scikit-learn library
+2.Implement Naïve Bayes method using scikit-learn library
+
 Use dataset available in https://umkc.box.com/s/ea6wn1cidukan67t02j60nmp1ljln3kd 
+
 Use train_test_split to create training and testing part
+
 Evaluate the model on testing part using score 
 
 Source Code:
@@ -24,9 +27,12 @@ Output:
 
 ![](https://github.com/garikapatisravani/PythonDeepLearning/blob/master/ICP4/screenshots/NB_Output.PNG)
 
-3. Implement linear SVM method using scikit library
+3.Implement linear SVM method using scikit library
+
 Use the same dataset above
+
 Use train_test_split to create training and testing part
+
 Evaluate the model on testing part using score 
 
 Source Code:
