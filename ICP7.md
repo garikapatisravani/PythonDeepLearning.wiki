@@ -1,9 +1,13 @@
 **# ICP7**
+
 **# Name: Sravani Garikapati**
+
 **# Class ID : 13**
+
 **# Video link : https://youtu.be/gV2ogzIxr6w**
 
 **# Tasks**
+
 **1.Change the classifier in the given code to**
 
 **a.SVM and see how accuracy changes**
@@ -44,7 +48,7 @@
 
 **c.Stemming**
 
-**d.Lemmatization **
+**d.Lemmatization**
 
 **e.Trigram**
 
